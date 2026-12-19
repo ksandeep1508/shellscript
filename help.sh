@@ -10,3 +10,4 @@ echo "userdel.sh is the deletion of the user by giving the name of the username 
 echo "third is reset the password we can reset the password by giving the name of the user"
 
 echo "fourth is the list the name of the user list name with id "
+## hey this is good
